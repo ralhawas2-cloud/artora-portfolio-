@@ -1,0 +1,309 @@
+.workshops-page {
+  min-height: 80vh;
+  padding: 35px 5% 70px;
+  background: #fff6f7;
+  color: #69556d;
+}
+
+.workshops-heading {
+  text-align: center;
+  padding: 65px 25px;
+  background: #d8cce8;
+  border-radius: 24px;
+  margin-bottom: 45px;
+}
+
+.workshops-heading span {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.workshops-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(35px, 5vw, 60px);
+  font-weight: normal;
+  margin: 20px 0;
+}
+
+.workshops-heading p {
+  color: #78687b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.workshops-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.workshops-toolbar h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.workshops-toolbar select {
+  padding: 14px 20px;
+  background: white;
+  border: 1px solid #ebcbd6;
+  border-radius: 12px;
+  color: #69556d;
+  font: inherit;
+  outline: none;
+}
+
+.workshops-toolbar select:focus {
+  border-color: #947b9c;
+}
+
+/* Workshop cards */
+
+.workshops-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.workshop-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 14px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #f2e6ef;
+  box-shadow: 0 5px 20px #69556d0d;
+  transition: transform 0.25s;
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+}
+
+.workshop-card > img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.workshop-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+  padding: 20px 8px 8px;
+}
+
+.workshop-tag {
+  display: inline-block;
+  background: #f2e6ef;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.workshop-info h2 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  font-weight: normal;
+  line-height: 1.3;
+  margin: 18px 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.workshop-info p {
+  color: #78687b;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.workshop-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 15px 0;
+}
+
+.workshop-meta span {
+  background: #fff6f7;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.workshop-info strong {
+  display: block;
+  font-size: 18px;
+  margin: 15px 0 20px;
+}
+
+.workshop-info .primary-btn {
+  display: flex;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Booking status */
+
+.booking-status {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  background: #e3efe5;
+  color: #42734b !important;
+  font-size: 14px;
+  margin-bottom: 15px !important;
+}
+
+/* Workshop details */
+
+.workshop-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #30243599;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.workshop-modal {
+  position: relative;
+  width: 540px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 25px;
+  background: #fff6f7;
+  border-radius: 24px;
+  box-shadow: 0 15px 45px #0002;
+}
+
+.workshop-modal > img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.workshop-modal h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+  line-height: 1.3;
+  margin: 22px 0 15px;
+}
+
+.workshop-modal p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #69556d;
+  overflow-wrap: anywhere;
+}
+
+.workshop-modal h3 {
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+.workshop-close {
+  position: absolute;
+  top: 35px;
+  inset-inline-end: 35px;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: white;
+  color: #69556d;
+  border: none;
+  border-radius: 50%;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.cancel-booking {
+  padding: 12px 20px;
+  color: #a34c60;
+  background: white;
+  border: 1px solid #ebcbd6;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.cancel-booking:hover {
+  background: #f9e3e8;
+}
+
+.booking-note {
+  display: block;
+  margin-top: 20px;
+  color: #78687b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .workshops-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .workshops-page {
+    padding: 25px 5% 45px;
+  }
+
+  .workshops-heading {
+    padding: 40px 20px;
+    margin-bottom: 30px;
+  }
+
+  .workshops-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workshops-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .workshops-toolbar h2 {
+    font-size: 27px;
+  }
+
+  .workshops-toolbar select {
+    width: 100%;
+  }
+
+  .workshop-card > img {
+    height: 220px;
+  }
+
+  .workshop-modal {
+    padding: 18px;
+  }
+
+  .workshop-modal > img {
+    height: 200px;
+  }
+
+  .workshop-close {
+    top: 28px;
+    inset-inline-end: 28px;
+  }
+}

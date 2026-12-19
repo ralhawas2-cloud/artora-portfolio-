@@ -1,0 +1,94 @@
+/* Arabic typography */
+
+html[dir='rtl'] body {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+html[dir='rtl'] h1,
+html[dir='rtl'] h2,
+html[dir='rtl'] h3 {
+  font-family: Tahoma, Arial, sans-serif;
+  letter-spacing: 0;
+  line-height: 1.5;
+}
+
+html[dir='rtl'] .eyebrow,
+html[dir='rtl'] .gallery-heading span,
+html[dir='rtl'] .artists-heading span,
+html[dir='rtl'] .workshops-heading span,
+html[dir='rtl'] .dashboard-header span {
+  letter-spacing: 0;
+}
+
+html[dir='rtl'] .hero h1 {
+  font-size: clamp(35px, 5vw, 62px);
+  line-height: 1.4;
+}
+
+/* Keep the Artora brand in English */
+
+html[dir='rtl'] .logo,
+html[dir='rtl'] .auth-logo,
+html[dir='rtl'] footer h2 {
+  font-family: Georgia, serif;
+  direction: ltr;
+  font-style: italic;
+}
+
+/* Dashboard and profile */
+
+html[dir='rtl'] .dashboard-sidebar button,
+html[dir='rtl'] .dashboard-sidebar a,
+html[dir='rtl'] .profile-sidebar button,
+html[dir='rtl'] .profile-sidebar a,
+html[dir='rtl'] .dashboard-table th,
+html[dir='rtl'] .dashboard-table td {
+  text-align: right;
+}
+
+html[dir='rtl'] .dashboard-stat strong {
+  overflow-wrap: anywhere;
+}
+
+html[dir='rtl'] .profile-header p {
+  direction: ltr;
+  text-align: right !important;
+}
+
+/* Password field */
+
+html[dir='rtl'] .password-field button {
+  right: auto;
+  left: 12px;
+}
+
+html[dir='rtl'] .password-field input {
+  padding-right: 15px;
+  padding-left: 75px;
+}
+
+/* Dialog close buttons */
+
+html[dir='rtl'] .gallery-close,
+html[dir='rtl'] .artist-close,
+html[dir='rtl'] .workshop-close {
+  right: auto;
+  left: 25px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  html[dir='rtl'] .hero h1 {
+    font-size: 35px;
+  }
+
+  html[dir='rtl'] .profile-sidebar button,
+  html[dir='rtl'] .profile-sidebar a {
+    text-align: center;
+  }
+
+  html[dir='rtl'] .navbar nav {
+    gap: 14px;
+  }
+}
