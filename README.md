@@ -1,7 +1,7 @@
 # Artora | Art Gallery & Creative Marketplace
 
-A bilingual full-stack web application designed to connect
-artists and art lovers through a digital creative marketplace.
+A bilingual full-stack web application connecting artists
+and art lovers through a digital creative marketplace.
 
 Developed by Rahaf Alhawas — 2026.
 
@@ -19,7 +19,7 @@ Artora provides an interactive platform where users can
 discover artworks, explore artist profiles, purchase paintings
 through a demo checkout, and reserve art workshops.
 
-The platform supports both Arabic and English and provides
+The platform supports Arabic and English and provides
 dedicated dashboards for artists and administrators.
 
 ## Key Features
@@ -53,23 +53,23 @@ dedicated dashboards for artists and administrators.
 
 ### Home Page
 
-![Home Page](screenshots/home.jpg)
+![Home Page](screenshots/Artora-Home.jpg)
 
 ### Art Gallery
 
-![Art Gallery](screenshots/gallery.jpg)
+![Art Gallery](screenshots/Artora-Gallery.jpg)
 
 ### Artists Page
 
-![Artists Page](screenshots/artists.jpg)
+![Artists Page](screenshots/Artora-Artists.jpg)
 
 ### Workshops Page
 
-![Workshops Page](screenshots/workshops.jpg)
+![Workshops Page](screenshots/Artora-Workshops.jpg)
 
 ### Arabic Interface
 
-![Arabic Interface](screenshots/arabic.jpg)
+![Arabic Interface](screenshots/Artora-Arabic.jpg)
 
 ---
 
