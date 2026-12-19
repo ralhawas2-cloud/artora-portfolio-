@@ -1,38 +1,110 @@
-# Artora – Art Gallery & Creative Marketplace
+# Artora | Art Gallery & Creative Marketplace
 
-A bilingual full-stack web application connecting artists
-with art lovers through an online art marketplace.
+A bilingual full-stack web application designed to connect
+artists and art lovers through a digital creative marketplace.
+
+Developed by Rahaf Alhawas — 2026.
+
+---
 
 ## Live Demo
 
-https://artora-gallery.pages.dev/
+[Visit Artora Website](https://artora-gallery.pages.dev/)
 
-## Features
+---
 
-- Arabic and English language support.
-- Artwork browsing, search, and filtering.
+## About the Project
+
+Artora provides an interactive platform where users can
+discover artworks, explore artist profiles, purchase paintings
+through a demo checkout, and reserve art workshops.
+
+The platform supports both Arabic and English and provides
+dedicated dashboards for artists and administrators.
+
+## Key Features
+
+- Bilingual interface (Arabic and English).
+- Responsive design for desktop and mobile.
+- Artwork search, filtering, and sorting.
 - Shopping cart and demo checkout.
 - Artist profiles and artwork management.
-- Workshop reservations and cancellation.
+- Workshop booking and cancellation.
 - User authentication and role-based access.
 - Artist and administrator dashboards.
-- Responsive design for desktop and mobile.
+- Database and image storage integration.
 
-## Technologies
+## Technologies Used
 
-- Frontend: React, JavaScript, HTML, CSS, Vite.
-- Backend: Supabase.
-- Database: PostgreSQL.
-- Deployment: Cloudflare Pages.
-- Version Control: GitHub.
+| Category | Technologies |
+|---|---|
+| Frontend | React, JavaScript, HTML, CSS |
+| Backend | Supabase |
+| Database | PostgreSQL |
+| Authentication | Supabase Auth |
+| Storage | Supabase Storage |
+| Build Tool | Vite |
+| Deployment | Cloudflare Pages |
+| Version Control | GitHub |
+
+---
+
+## Project Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home.jpg)
+
+### Art Gallery
+
+![Art Gallery](screenshots/gallery.jpg)
+
+### Artists Page
+
+![Artists Page](screenshots/artists.jpg)
+
+### Workshops Page
+
+![Workshops Page](screenshots/workshops.jpg)
+
+### Arabic Interface
+
+![Arabic Interface](screenshots/arabic.jpg)
+
+---
+
+## System Architecture
+
+- React provides the interactive user interface.
+- Supabase handles authentication, database, and storage.
+- PostgreSQL stores application records.
+- Role-based access supports customers, artists, and administrators.
+- Cloudflare Pages hosts the deployed application.
+
+## Project Status
+
+Deployed and available as a live demonstration.
+
+Payment and checkout functionality are for demonstration
+purposes only.
+
+---
 
 ## Developer
 
-Developed by Rahaf Alhawas – 2026.
+**Rahaf Alhawas**
+
+Information Technology | Web Development | AI
+
+[LinkedIn](https://www.linkedin.com/in/rahaf-alh/)
+
+---
 
 ## Copyright
 
-© 2026 Rahaf Alhawas.
+© 2026 Rahaf Alhawas — Artora.
+
 All rights reserved for the original website work.
-Third-party artwork remains the property of its
-respective rights holders.
+
+Third-party artwork and materials retain their respective
+rights and licenses.
